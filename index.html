@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz định hướng ngành Truyền thông</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Quiz định hướng mảng ngành Truyền thông</h1>
+      <p class="sub">
+        Trả lời 12 câu hỏi để xem bạn phù hợp với hướng nào nhất. (Chỉ chọn 1 đáp án mỗi câu)
+      </p>
+    </header>
+
+    <section id="screen-start" class="card">
+      <h2>Bắt đầu</h2>
+      <p class="muted">
+        Không có đáp án “đúng/sai”. Chọn câu trả lời giống bạn nhất.
+      </p>
+      <div class="actions">
+        <button id="btn-start" class="btn primary">Start</button>
+      </div>
+    </section>
+
+    <section id="screen-quiz" class="card hidden" aria-live="polite">
+      <div class="progress">
+        <div class="bar"><div id="bar-fill" class="fill"></div></div>
+        <div class="meta"><span id="q-count">1/12</span></div>
+      </div>
+
+      <h2 id="q-title">Câu hỏi</h2>
+      <div id="choices" class="choices"></div>
+
+      <div class="actions">
+        <button id="btn-back" class="btn ghost" disabled>Back</button>
+        <button id="btn-next" class="btn primary" disabled>Next</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="card hidden">
+      <h2>Kết quả của bạn</h2>
+
+      <div class="result-box">
+        <div class="badge" id="result-badge">Top match</div>
+        <h3 id="result-title">...</h3>
+        <p id="result-desc" class="result-desc">...</p>
+
+        <div class="divider"></div>
+
+        <p class="muted">
+          <strong>Chương trình đào tạo của trường:</strong>
+          <span id="result-program">...</span>
+        </p>
+
+        <div id="runnerup" class="runnerup hidden">
+          <p class="muted"><strong>Xu hướng thứ 2 của bạn:</strong> <span id="runnerup-title"></span></p>
+        </div>
+
+        <details class="details">
+          <summary>Xem điểm chi tiết</summary>
+          <div id="score-table" class="score-table"></div>
+        </details>
+      </div>
+
+      <div class="actions">
+        <button id="btn-retry" class="btn ghost">Làm lại</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span class="muted">Made for Open Day ✨</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
